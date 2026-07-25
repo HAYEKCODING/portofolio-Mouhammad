@@ -149,12 +149,30 @@ const EDUCATION = [
 ];
 
 const SERVICES = [
-  { title: "Sites web professionnels", desc: "Landing pages, portfolios, sites vitrine avec design premium et performances optimisées." },
-  { title: "Applications métier", desc: "Systèmes de gestion, dashboards admin, outils internes sur mesure pour les PME." },
-  { title: "APIs REST", desc: "Conception et développement d'APIs sécurisées, documentées et scalables." },
-  { title: "Plateformes E-learning", desc: "LMS complets avec gestion des cours, étudiants, paiements et certifications." },
-  { title: "E-Commerce", desc: "Boutiques en ligne avec catalogue, panier, paiement Mobile Money / intégration CI." },
-  { title: "Apps d'entreprise", desc: "ERP léger, gestion RH, comptabilité, facturation adaptés au marché africain." },
+  {
+    title: "Sites web professionnels",
+    desc: "Landing pages, portfolios, sites vitrine avec design premium et performances optimisées.",
+  },
+  {
+    title: "Applications métier",
+    desc: "Systèmes de gestion, dashboards admin, outils internes sur mesure pour les PME.",
+  },
+  {
+    title: "APIs REST",
+    desc: "Conception et développement d'APIs sécurisées, documentées et scalables.",
+  },
+  {
+    title: "Plateformes E-learning",
+    desc: "LMS complets avec gestion des cours, étudiants, paiements et certifications.",
+  },
+  {
+    title: "E-Commerce",
+    desc: "Boutiques en ligne avec catalogue, panier, paiement Mobile Money / intégration CI.",
+  },
+  {
+    title: "Apps d'entreprise",
+    desc: "ERP léger, gestion RH, comptabilité, facturation adaptés au marché africain.",
+  },
 ];
 
 /* -------------------- Component -------------------- */
@@ -297,34 +315,46 @@ function Portfolio() {
       </nav>
 
       {/* HERO */}
-      <header
-        id="home"
-        className="relative overflow-hidden grain-bg"
-      >
+      <header id="home" className="relative overflow-hidden grain-bg">
         {/* Floating gradient blobs */}
         <div aria-hidden className="pointer-events-none absolute inset-0 -z-0">
           <div
             className="animate-float-blob absolute -top-32 -left-24 w-[520px] h-[520px] rounded-full opacity-40 blur-3xl"
-            style={{ background: "radial-gradient(circle at 30% 30%, oklch(0.78 0.14 250 / 0.55), transparent 60%)" }}
+            style={{
+              background:
+                "radial-gradient(circle at 30% 30%, oklch(0.78 0.14 250 / 0.55), transparent 60%)",
+            }}
           />
           <div
             className="animate-float-blob-slow absolute top-40 -right-32 w-[560px] h-[560px] rounded-full opacity-40 blur-3xl"
-            style={{ background: "radial-gradient(circle at 60% 40%, oklch(0.85 0.12 80 / 0.5), transparent 60%)" }}
+            style={{
+              background:
+                "radial-gradient(circle at 60% 40%, oklch(0.85 0.12 80 / 0.5), transparent 60%)",
+            }}
           />
           <div
             className="animate-float-blob absolute bottom-0 left-1/3 w-[420px] h-[420px] rounded-full opacity-30 blur-3xl"
-            style={{ background: "radial-gradient(circle, oklch(0.9 0.09 155 / 0.4), transparent 60%)", animationDelay: "-6s" }}
+            style={{
+              background: "radial-gradient(circle, oklch(0.9 0.09 155 / 0.4), transparent 60%)",
+              animationDelay: "-6s",
+            }}
           />
         </div>
 
         <div className="relative max-w-6xl mx-auto px-6 lg:px-10 pt-16 lg:pt-28 pb-20 lg:pb-32 grid lg:grid-cols-[1.35fr_1fr] gap-16 items-center">
           <div>
-            <div className="flex items-center gap-3 mb-8 reveal reveal-in" style={{ transitionDelay: "0.05s" }}>
+            <div
+              className="flex items-center gap-3 mb-8 reveal reveal-in"
+              style={{ transitionDelay: "0.05s" }}
+            >
               <span className="w-8 h-px bg-brand" />
               <span className="text-kicker">Full Stack Developer · Bouaké, CI</span>
               <span className="ml-1 inline-flex h-2 w-2 rounded-full bg-brand animate-pulse-ring" />
             </div>
-            <h1 className="text-display text-[clamp(3rem,7vw,6rem)] leading-[0.95] mb-8 reveal reveal-in" style={{ transitionDelay: "0.1s" }}>
+            <h1
+              className="text-display text-[clamp(3rem,7vw,6rem)] leading-[0.95] mb-8 reveal reveal-in"
+              style={{ transitionDelay: "0.1s" }}
+            >
               Al Hadj Mouhammad Al Hamine
               <br />
               <span className="italic shimmer-brand">Diabagaté.</span>
@@ -333,9 +363,9 @@ function Portfolio() {
               Software Engineer & Application Developer.
             </p>
             <p className="text-[15px] text-ink-soft leading-relaxed max-w-xl mb-10">
-              Je conçois des applications modernes, performantes et évolutives — en transformant
-              des idées complexes en solutions numériques fiables et scalables pour les entreprises
-              et startups africaines.
+              Je conçois des applications modernes, performantes et évolutives — en transformant des
+              idées complexes en solutions numériques fiables et scalables pour les entreprises et
+              startups africaines.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 mb-10">
@@ -389,14 +419,19 @@ function Portfolio() {
           </div>
 
           {/* Portrait */}
-          <div className="relative mx-auto lg:ml-auto w-full max-w-sm reveal reveal-in" style={{ transitionDelay: "0.3s" }}>
+          <div
+            className="relative mx-auto lg:ml-auto w-full max-w-sm reveal reveal-in"
+            style={{ transitionDelay: "0.3s" }}
+          >
             <div
               aria-hidden
               className="animate-spin-slow absolute -inset-8 rounded-full opacity-30"
               style={{
-                background: "conic-gradient(from 0deg, transparent, var(--brand), transparent 40%, var(--gold), transparent 80%)",
+                background:
+                  "conic-gradient(from 0deg, transparent, var(--brand), transparent 40%, var(--gold), transparent 80%)",
                 mask: "radial-gradient(circle, transparent 55%, black 56%, black 60%, transparent 61%)",
-                WebkitMask: "radial-gradient(circle, transparent 55%, black 56%, black 60%, transparent 61%)",
+                WebkitMask:
+                  "radial-gradient(circle, transparent 55%, black 56%, black 60%, transparent 61%)",
               }}
             />
             <div className="absolute -inset-4 border border-hairline rounded-2xl -rotate-2" />
@@ -418,7 +453,10 @@ function Portfolio() {
               <div
                 aria-hidden
                 className="absolute inset-0 opacity-50 mix-blend-overlay"
-                style={{ background: "linear-gradient(135deg, transparent 45%, oklch(0.85 0.12 250 / 0.25) 100%)" }}
+                style={{
+                  background:
+                    "linear-gradient(135deg, transparent 45%, oklch(0.85 0.12 250 / 0.25) 100%)",
+                }}
               />
             </div>
             <div className="absolute -bottom-4 -left-4 bg-card border border-hairline rounded-lg px-4 py-3 shadow-soft hover:-translate-y-1 transition-transform">
@@ -444,14 +482,28 @@ function Portfolio() {
               {[...Array(2)].map((_, dup) => (
                 <div key={dup} className="flex items-center gap-8 pr-8" aria-hidden={dup === 1}>
                   <span className="text-brand">// Stack</span>
-                  {["PHP", "JavaScript", "TypeScript", "React", "Next.js", "Java", "Spring Boot", "Python", "MySQL", "PostgreSQL", "Docker", "Tailwind CSS"].map(
-                    (t) => (
-                      <span key={t} className="hover:text-ink transition-colors flex items-center gap-8">
-                        {t}
-                        <span className="text-hairline">✦</span>
-                      </span>
-                    ),
-                  )}
+                  {[
+                    "PHP",
+                    "JavaScript",
+                    "TypeScript",
+                    "React",
+                    "Next.js",
+                    "Java",
+                    "Spring Boot",
+                    "Python",
+                    "MySQL",
+                    "PostgreSQL",
+                    "Docker",
+                    "Tailwind CSS",
+                  ].map((t) => (
+                    <span
+                      key={t}
+                      className="hover:text-ink transition-colors flex items-center gap-8"
+                    >
+                      {t}
+                      <span className="text-hairline">✦</span>
+                    </span>
+                  ))}
                 </div>
               ))}
             </div>
@@ -469,7 +521,7 @@ function Portfolio() {
           <div>
             <div className="text-kicker mb-4">À propos</div>
             <h2 className="text-display text-4xl lg:text-5xl leading-tight">
-              Un developpeur full stack  <em className="text-brand">rigoureux</em>, tourné vers la
+              Un developpeur full stack <em className="text-brand">rigoureux</em>, tourné vers la
               qualité et la livraison.
             </h2>
           </div>
@@ -637,10 +689,7 @@ function Portfolio() {
       </section>
 
       {/* ARCHITECTURE */}
-      <section
-        ref={setRef(3)}
-        className="reveal border-t border-hairline bg-parchment/40"
-      >
+      <section ref={setRef(3)} className="reveal border-t border-hairline bg-parchment/40">
         <div className="max-w-6xl mx-auto px-6 lg:px-10 py-24 lg:py-32">
           <div className="mb-16 max-w-2xl">
             <div className="text-kicker mb-4">Architecture</div>
@@ -659,10 +708,7 @@ function Portfolio() {
               { n: "04", t: "Base de données", d: "MySQL · PostgreSQL" },
               { n: "05", t: "Déploiement", d: "Docker · Vercel · CI/CD" },
             ].map((l, idx) => (
-              <div
-                key={l.n}
-                className="relative card-editorial p-6"
-              >
+              <div key={l.n} className="relative card-editorial p-6">
                 <div className="text-[11px] font-mono text-brand mb-3">{l.n}</div>
                 <div className="text-display text-xl mb-2">{l.t}</div>
                 <div className="text-[13px] text-ink-soft font-mono">{l.d}</div>
@@ -689,8 +735,8 @@ function Portfolio() {
             Expérience & Formation
           </h2>
           <p className="text-ink-soft">
-            Un parcours académique solide, complété d'une expérience professionnelle backend
-            réelle en entreprise.
+            Un parcours académique solide, complété d'une expérience professionnelle backend réelle
+            en entreprise.
           </p>
         </div>
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16">
@@ -735,11 +781,7 @@ function Portfolio() {
       </section>
 
       {/* CONTACT */}
-      <section
-        id="contact"
-        ref={setRef(6)}
-        className="reveal border-t border-hairline"
-      >
+      <section id="contact" ref={setRef(6)} className="reveal border-t border-hairline">
         <div className="max-w-6xl mx-auto px-6 lg:px-10 py-24 lg:py-32 grid lg:grid-cols-[1.2fr_1fr] gap-16">
           <div>
             <div className="text-kicker mb-4">Contact</div>
@@ -762,7 +804,11 @@ function Portfolio() {
           </div>
           <div className="space-y-3">
             {[
-              { label: "Email", value: "diabagatem28@gmail.com", href: "mailto:diabagatem28@gmail.com" },
+              {
+                label: "Email",
+                value: "diabagatem28@gmail.com",
+                href: "mailto:diabagatem28@gmail.com",
+              },
               { label: "Téléphone", value: "+225 01 02 78 48 77", href: "tel:+2250102784877" },
               { label: "Localisation", value: "Bouaké, Côte d'Ivoire" },
               { label: "GitHub", value: "@HAYEKCODING", href: "https://github.com/HAYEKCODING" },
@@ -776,7 +822,13 @@ function Portfolio() {
               return (
                 <Tag
                   key={c.label}
-                  {...(c.href ? { href: c.href, target: c.href.startsWith("http") ? "_blank" : undefined, rel: "noreferrer" } : {})}
+                  {...(c.href
+                    ? {
+                        href: c.href,
+                        target: c.href.startsWith("http") ? "_blank" : undefined,
+                        rel: "noreferrer",
+                      }
+                    : {})}
                   className="block card-editorial card-editorial-hover px-5 py-4 flex items-center justify-between"
                 >
                   <div>
@@ -888,7 +940,9 @@ function TimelineColumn({
               {it.date}
             </div>
             <div className="text-display text-xl mb-1">{it.role}</div>
-            <div className={`text-[13px] font-medium mb-3 ${accent === "brand" ? "text-brand" : "text-gold"}`}>
+            <div
+              className={`text-[13px] font-medium mb-3 ${accent === "brand" ? "text-brand" : "text-gold"}`}
+            >
               {it.org}
             </div>
             <p className="text-[14px] text-ink-soft leading-relaxed mb-3">{it.desc}</p>
