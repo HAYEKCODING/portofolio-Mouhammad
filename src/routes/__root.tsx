@@ -93,9 +93,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Mohamed Diabagaté — Full Stack Software" },
-      { name: "twitter:description", content: "Mohamed Diabagaté — Full Stack Developer & Software Engineer basé à Bouaké, Côte d'Ivoire. Applications web modernes, APIs sécurisées et solutions sur mesure pour PME et startups." },
-      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/15bb3329-1777-4f92-bf52-3dc0192f5de9" },
-      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/15bb3329-1777-4f92-bf52-3dc0192f5de9" },
+      {
+        name: "twitter:description",
+        content:
+          "Mohamed Diabagaté — Full Stack Developer & Software Engineer basé à Bouaké, Côte d'Ivoire. Applications web modernes, APIs sécurisées et solutions sur mesure pour PME et startups.",
+      },
+      {
+        property: "og:image",
+        content:
+          "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/15bb3329-1777-4f92-bf52-3dc0192f5de9",
+      },
+      {
+        name: "twitter:image",
+        content:
+          "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/15bb3329-1777-4f92-bf52-3dc0192f5de9",
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
