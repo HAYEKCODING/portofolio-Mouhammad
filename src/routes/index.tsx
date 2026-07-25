@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import avatar from "@/assets/avatar.jpg.asset.json";
+import avatar from "@/assets/photo_2026-07-22_13-43-49.jpg";
 
 export const Route = createFileRoute("/")({
   component: Portfolio,
@@ -406,7 +406,7 @@ function Portfolio() {
               className="relative aspect-[4/5] rounded-2xl overflow-hidden bg-parchment shadow-lift transition-transform duration-300"
             >
               <img
-                src={avatar.url}
+                src={avatar}
                 alt="Portrait de Mohamed Diabagaté"
                 className="w-full h-full object-cover"
                 width={1024}
